@@ -1,1 +1,0 @@
-import{j as s,a7 as e,L as t,_ as a}from"./main-CzUiyUu9.js";const i=e.lazy(()=>a(()=>import("./index-B9joM6oB.js"),[])),n=()=>s.jsx(e.Suspense,{fallback:s.jsx(t,{info:"Loading event submission..."}),children:s.jsx(i,{showSubmit:!0,pickSourceEvent:!0})});export{n as default};
