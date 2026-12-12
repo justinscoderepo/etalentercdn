@@ -1,1 +1,0 @@
-import{j as r,a7 as s,_ as o}from"./main-DgAYZRHE.js";import{D as t,H as d}from"./index-DdNABMMw.js";import"./index-BOimG8nO.js";const i=s.lazy(()=>o(()=>import("./formBuilder-DWsf17rr.js"),[])),n=({flush:e,...a})=>r.jsx(t,{backend:d,children:r.jsx("div",{className:e?"bg-surface flex":"bg-surface p-5 flex ",children:r.jsx(i,{...a})})});export{n as default};
