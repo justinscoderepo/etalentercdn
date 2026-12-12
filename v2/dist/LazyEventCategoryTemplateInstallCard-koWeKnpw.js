@@ -1,0 +1,1 @@
+import{j as t,r as a,_ as r}from"./main-6VyuQSMk.js";const s=a.lazy(()=>r(()=>import("./EventCategoryTemplateInstallCard-Cpl-s6vX.js"),[]));function n(e){return t.jsx(a.Suspense,{fallback:null,children:t.jsx(s,{...e})})}export{n as L};
