@@ -1,0 +1,1 @@
+import{j as s,a8 as e,L as t,_ as a}from"./main-CigU2Grp.js";const i=e.lazy(()=>a(()=>import("./index-D07Om8IM.js"),[])),n=()=>s.jsx(e.Suspense,{fallback:s.jsx(t,{info:"Loading event submission..."}),children:s.jsx(i,{showSubmit:!0,pickSourceEvent:!0})});export{n as default};
