@@ -1,0 +1,1 @@
+const e=t=>t?.data?.Results??t?.data,n=t=>`/Public/Ticket/${t}`,o=t=>String(t||"").trim().split(/[?#]/)[0].replace(/\/+$/,"").split("/").pop(),a=t=>t?new Date(t).toLocaleDateString(void 0,{day:"numeric",month:"short",year:"numeric"}):"",c=t=>[...new Set([a(t?.StartDate),a(t?.EndDate)].filter(Boolean))].join(" – ");export{e as a,c as b,n as c,o as t};
