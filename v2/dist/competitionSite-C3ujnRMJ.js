@@ -1,0 +1,1 @@
+const t=/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname)?"http://localhost:3100":"https://etalenter.com",e=()=>`${t}/category/competition-items/`,c=o=>`${t}/competitions/${encodeURIComponent(o)}/`;export{c as a,e as c};
