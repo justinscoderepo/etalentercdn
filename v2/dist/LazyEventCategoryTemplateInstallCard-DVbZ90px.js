@@ -1,1 +1,0 @@
-import{j as t,r as a,_ as r}from"./main-CigU2Grp.js";const s=a.lazy(()=>r(()=>import("./EventCategoryTemplateInstallCard-ceE2p1pn.js"),[]));function n(e){return t.jsx(a.Suspense,{fallback:null,children:t.jsx(s,{...e})})}export{n as L};
