@@ -1,0 +1,1 @@
+import{a3 as r,r as n}from"./main-q_pDUymg.js";import{w as d,h as o}from"./settings-DcJCY1oN.js";function u(e){const{advancedSettings:t}=r(),s=t?.HiddenResultLevels;return n.useMemo(()=>Array.isArray(e)?d(e,o({HiddenResultLevels:s})):e,[e,s])}export{u};
