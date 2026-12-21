@@ -75,6 +75,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "gcckalotsavam.bksbahrain.com": {
+      "isActive": false,
       "allowedEvents": "292",
       "isCandidateOnly": true,
       "emailConfigFrom": "GCC Kalotsavam",
@@ -91,6 +92,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "youthfestival.akgma.com": {
+      "organizerUserId": 22539,
       "allowedEvents": "202,201",
       "isCandidateOnly": true,
       "emailConfigFrom": "AKGMA Youth Festival",
@@ -107,6 +109,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "kalolsavam.akgma.com": {
+      "isActive": false,
       "isCandidateOnly": true,
       "emailConfigFrom": "AKGMA Kalolsavam",
       "emailConfigLogo": "https://justinscoderepo.github.io/etalentercdn/Content/Images/tenants/whatsapp-2025-03-05.jpg",
@@ -122,6 +125,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "kalolsavamadmin.yuvakalasahithyuae.org": {
+      "isActive": false,
       "emailConfigFrom": "Yuvakalasahithy Kalotsavam",
       "emailConfigLogo": "https://yuvakalasahithyuae.org/wp-content/uploads/2021/01/yuva.jpg",
       "siteLogo": "https://yuvakalasahithyuae.org/wp-content/uploads/2021/01/yuva.jpg",
@@ -136,6 +140,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "registration.yuvakalasahithyuae.org": {
+      "isActive": false,
       "emailConfigFrom": "Yuvakalasahithy Kalotsavam",
       "emailConfigLogo": "https://yuvakalasahithyuae.org/wp-content/uploads/2021/01/yuva.jpg",
       "siteLogo": "https://yuvakalasahithyuae.org/wp-content/uploads/2021/01/yuva.jpg",
@@ -228,6 +233,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "kalamela.ocymkollamdiocese.com": {
+      "isActive": false,
       "emailConfigFrom": "Kalamela OCYM Kollam Diocese",
       "emailConfigLogo": "https://justinscoderepo.github.io/etalentercdn/Content/Images/tenants/ocym-shiels.png",
       "siteLogo": "https://justinscoderepo.github.io/etalentercdn/Content/Images/tenants/ocym-shiels.png",
@@ -242,6 +248,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "sahithyolsavam.kscabudhabi.com": {
+      "isActive": false,
       "allowedEvents": "295",
       "isCandidateOnly": true,
       "emailConfigFrom": "KSC Abu Dhabi",
@@ -259,7 +266,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "youthfestival.kscabudhabi.com": {
-      "allowedEvents": "294",
+      "allowedEvents": "958,294",
       "isCandidateOnly": true,
       "emailConfigFrom": "KSC Abu Dhabi",
       "emailConfigLogo": "https://www.kscabudhabi.com/wp-content/themes/Nextline_V5-main/images/logo-new2.png",
@@ -276,6 +283,7 @@
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
     "uaeopenwintersports.kscabudhabi.com": {
+      "isActive": false,
       "allowedEvents": "296",
       "isCandidateOnly": true,
       "emailConfigFrom": "KSC Abu Dhabi",
