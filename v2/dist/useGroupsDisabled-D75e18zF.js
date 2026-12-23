@@ -1,1 +1,0 @@
-import{V as e}from"./main-Dr7PLye-.js";const t=s=>s===!0||typeof s=="string"&&["yes","true","1","enabled"].includes(s.trim().toLowerCase()),n=()=>{const{advancedSettings:s}=e();return t(s?.DisableGroups)};export{n as u};
