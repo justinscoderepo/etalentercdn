@@ -1,1 +1,0 @@
-import{j as t,r as a,_ as r}from"./main-DeJyBok-.js";const s=a.lazy(()=>r(()=>import("./EventCategoryTemplateInstallCard-hjhEM8Sl.js"),[]));function n(e){return t.jsx(a.Suspense,{fallback:null,children:t.jsx(s,{...e})})}export{n as L};
