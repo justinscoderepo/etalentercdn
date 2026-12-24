@@ -1,0 +1,1 @@
+import{j as t,r as a,_ as r}from"./main-Bfi7MPOt.js";const s=a.lazy(()=>r(()=>import("./EventCategoryTemplateInstallCard-ue1Dpe7i.js"),[]));function n(e){return t.jsx(a.Suspense,{fallback:null,children:t.jsx(s,{...e})})}export{n as L};
