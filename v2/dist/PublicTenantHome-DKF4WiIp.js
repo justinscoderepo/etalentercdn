@@ -1,0 +1,1 @@
+import{j as o,r as e,_ as r}from"./main-DtL50wBa.js";import{u as s}from"./useTenantHome-B71yipxQ.js";const i=e.lazy(()=>r(()=>import("./Home-Cpx0z_a_.js"),[])),n=e.lazy(()=>r(()=>import("./PublicCompetitionLists-Dw_8SP9S.js"),[])),u=()=>{const t=s();return t===void 0?null:t?o.jsx(n,{tenant:t}):o.jsx(i,{})};export{u as default};
