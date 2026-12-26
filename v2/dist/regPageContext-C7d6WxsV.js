@@ -1,0 +1,1 @@
+import{r as o}from"./main-C9IcnpAl.js";const e=()=>{},s={page:{Event:{}},tabs:[],docs:{},nav:{onTab:e,onRegister:e,onItem:e},route:{sub:void 0,query:""},editing:!1},a=o.createContext(s),r=()=>o.useContext(a),u=()=>{const{page:t,editing:n}=r();return!!n||!!t?.PublicEvent?.ShowScheduleTimes};export{s as E,a as R,u as a,r as u};

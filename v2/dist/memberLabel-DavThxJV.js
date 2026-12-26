@@ -1,0 +1,1 @@
+const t=r=>{const e=String(r||"").trim();if(!e)return{one:"Member",many:"Members",lowerMany:"members"};const n=/s$/i.test(e)?e:`${e}s`;return{one:e,many:n,lowerMany:n}},s=(r,e="Registration ID")=>String(r||"").trim()||e;export{s as i,t as m};
