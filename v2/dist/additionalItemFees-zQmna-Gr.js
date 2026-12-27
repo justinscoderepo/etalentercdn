@@ -1,0 +1,1 @@
+function n(o){const t=new Map;return(Array.isArray(o)?o:[]).filter(e=>e?.CompetitionCategoryId).forEach(e=>{const{CompetitionCategoryId:r,...s}=e,i=e.Group?JSON.stringify([e.Group,Number(e.AdditionalFees),Number(e.AdditionalMemberFees)||0]):JSON.stringify([r]);t.has(i)||t.set(i,{...s,categories:[]}),t.get(i).categories.push(r)}),[...t.values()]}export{n as g};
