@@ -282,6 +282,22 @@
       "isLocalHost": false,
       "apiUrl": "https://etalenterapi.azurewebsites.net"
     },
+    "youthfestival.iscabudhabi.com": {
+      "allowedEvents": "960",
+      "isCandidateOnly": true,
+      "emailConfigFrom": "ISC Open Youth Fest",
+      "emailConfigLogo": "https://etalenterfiles2.blob.core.windows.net/photos/960/103689_639333072318787646_cc5c5707-9254-4a14-9ea9-b41d1dc63c20.png?sv=2026-02-06&se=2126-12-19T20%3A00%3A31Z&sr=b&sp=r&sig=wTCt0nNrktPxTLXBTGJF9EC45fy7W5aJKoO2julG6Kk%3D",
+      "siteLogo": "https://etalenterfiles2.blob.core.windows.net/photos/960/103689_639333072318787646_cc5c5707-9254-4a14-9ea9-b41d1dc63c20.png?sv=2026-02-06&se=2126-12-19T20%3A00%3A31Z&sr=b&sp=r&sig=wTCt0nNrktPxTLXBTGJF9EC45fy7W5aJKoO2julG6Kk%3D",
+      "emailConfigSiteUrl": "https://youthfestival.iscabudhabi.com",
+      "emailConfigFacebook": "https://www.facebook.com/etalenter",
+      "emailConfigLinkedin": "https://www.linkedin.com/company/etalenter",
+      "emailConfigSupportEmail": "support@etalenter.com",
+      "emailConfigCompany": "India Social & Cultural Centre (ISC), Abu Dhabi",
+      "emailSupportWhatsApp": "+919605656508",
+      "backgroundColor": "#FFFFFF",
+      "isLocalHost": false,
+      "apiUrl": "https://etalenterapi.azurewebsites.net"
+    },
     "uaeopenwintersports.kscabudhabi.com": {
       "isActive": false,
       "allowedEvents": "296",
