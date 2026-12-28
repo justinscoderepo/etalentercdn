@@ -1,1 +1,0 @@
-import{j as t,r as a,_ as r}from"./main-BjZIM4-x.js";const s=a.lazy(()=>r(()=>import("./EventCategoryTemplateInstallCard-uBY4K3LO.js"),[]));function n(e){return t.jsx(a.Suspense,{fallback:null,children:t.jsx(s,{...e})})}export{n as L};
