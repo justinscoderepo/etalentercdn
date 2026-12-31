@@ -1,0 +1,1 @@
+import{p as s}from"./main-CQPjVUzb.js";const n=async o=>{try{const r=(await s("/AccountJson/VerifyGoogleUser",{googleToken:o}))?.data;return r?.success?{email:r.email,isGmail:!!r.isGmail,accounts:Array.isArray(r.accounts)?r.accounts:[],nextAlias:r.nextAlias||null}:null}catch(e){return console.error("VerifyGoogleUser - error:",e),null}};export{n as v};
