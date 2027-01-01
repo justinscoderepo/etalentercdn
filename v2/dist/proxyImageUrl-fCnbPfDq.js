@@ -1,1 +1,0 @@
-import{ad as e,m as c}from"./main-GIg2M0rG.js";const s=["freepik.com","cdn-icons","flaticon.com","nicepng.com"],a=o=>!o||!e(o)?null:s.some(n=>o.includes(n))?o:`${c}/PublicJson/GetImage?fullUrl=${encodeURIComponent(o)}`;export{a as b};
