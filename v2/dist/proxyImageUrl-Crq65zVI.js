@@ -1,0 +1,1 @@
+import{ae as e,m as c}from"./main-CLDRrChz.js";const s=["freepik.com","cdn-icons","flaticon.com","nicepng.com"],a=o=>!o||!e(o)?null:s.some(n=>o.includes(n))?o:`${c}/PublicJson/GetImage?fullUrl=${encodeURIComponent(o)}`;export{a as b};
