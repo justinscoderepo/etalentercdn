@@ -1,1 +1,0 @@
-import{j as t,r as a,_ as r}from"./main-B_W3T5rc.js";const s=a.lazy(()=>r(()=>import("./EventCategoryTemplateInstallCard-ke8gkWX2.js"),[]));function n(e){return t.jsx(a.Suspense,{fallback:null,children:t.jsx(s,{...e})})}export{n as L};
